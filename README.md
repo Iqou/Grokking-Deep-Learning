@@ -21,9 +21,9 @@ This is a chapter-by-chapter notebook collection for Tugas 2, based on Andrew W.
 | 13 | [Automatic differentiation](Chapter_13_autograd_framework.ipynb) | Build an autograd engine, verify reused gradients and use it to train feedforward and recurrent layers. |
 | 14 | [Long short-term memory](Chapter_14_lstm_language_model.ipynb) | Compare vanilla RNN and LSTM character models using truncated backpropagation on Shakespeare. |
 | 15 | [Federated learning](Chapter_15_federated_learning.ipynb) | Train a spam baseline, simulate federated averaging and verify an encrypted aggregation round. |
-| 16 | [Where to go from here](Chapter_16_where_to_go_from_here.ipynb) | Plan how to move from NumPy to a framework, strengthen the math and reproduce research. |
+| 16 | [Where to go from here](Chapter_16_where_to_go_from_here.ipynb) | Compare a NumPy model with micrograd, then plan how to strengthen the math and reproduce research. |
 
-Chapters 1, 2 and 16 are reading notebooks. Chapter 7 includes a short calculation to accompany the diagrams. The assignment schedule lists Chapters 1–15. Chapter 16 is included to cover the book’s final chapter.
+Every notebook includes a worked “Try it yourself” exercise, with code, saved outputs and an explanation. Chapters 1, 2 and 16 introduce their main topics through reading and apply them in the exercise. The assignment schedule lists Chapters 1–15. Chapter 16 covers the book’s final chapter.
 
 ## Run the notebooks
 
