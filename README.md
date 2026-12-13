@@ -64,9 +64,11 @@ I kept the notebooks and their saved outputs at the repository root. I used [stu
 
 ## Sources and attribution
 
-<img src="assets/grokking-deep-learning-cover.png" alt="Cover of Grokking Deep Learning by Andrew W. Trask" width="240">
-
-*Cover design by Leslie Haimes. Manning Publications, 2019.*
+<p align="center">
+  <img src="assets/grokking-deep-learning-cover.png" alt="Cover of Grokking Deep Learning by Andrew W. Trask" width="440">
+  <br>
+  <em>Cover design by Leslie Haimes. Manning Publications, 2019.</em>
+</p>
 
 I followed the theory and experiment sequence in Andrew W. Trask’s *Grokking Deep Learning* (Manning, 2019) and included chapter and page references alongside the NumPy reproductions. I used AI assistance to draft the explanations and help implement and check the code. The book and datasets remain subject to their respective source terms. [Manning book page](https://www.manning.com/books/grokking-deep-learning) · [Author’s companion code and data](https://github.com/iamtrask/Grokking-Deep-Learning)
 
