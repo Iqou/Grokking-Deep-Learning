@@ -1,0 +1,5 @@
+# Local data, kernels and environments
+.data/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
